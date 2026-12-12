@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cinder Sigils — a roguelike deckbuilder</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🔥</text></svg>">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="stage">
+  <div id="backdrop"></div>
+  <canvas id="embers" width="1280" height="800"></canvas>
+
+  <header id="topbar">
+    <div id="brand">CINDER&nbsp;SIGILS</div>
+    <div id="hero-stats"></div>
+    <div id="relic-row" title="Relics"></div>
+    <div id="top-actions">
+      <button id="btn-deck" class="top-btn" title="View deck (D)">Deck <span id="deck-count">10</span></button>
+      <button id="btn-map" class="top-btn" title="View map (M)">Map</button>
+      <button id="btn-sound" class="top-btn" title="Toggle sound">Sound on</button>
+    </div>
+  </header>
+
+  <main id="screen"></main>
+
+  <div id="overlay" class="hidden">
+    <div id="overlay-box">
+      <div id="overlay-head"><span id="overlay-title"></span><button id="overlay-close">✕</button></div>
+      <div id="overlay-body"></div>
+    </div>
+  </div>
+
+  <div id="toast" class="hidden"></div>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
